@@ -5,7 +5,7 @@ A Raspberry Pi 4B prototype that explores two ways to control a prosthetic hand.
 
 ## Project Demonstration
 
-[▶ Watch Smart Prosthetic Hand Demonstration](PASTE_VIDEO_LINK_HERE)
+[▶ Watch Smart Prosthetic Hand Demonstration](./Smart_Prosthetic_Hand_Demo.mp4)
 
 The demonstration includes:
 - Offline voice-controlled finger movements
