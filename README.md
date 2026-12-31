@@ -36,7 +36,7 @@ These figures come from `show_emg_accuracy.py`, which prints stored results. The
 
 ## Software packages
 
-- `Prosthetic_Hand_GitHub_Lite.zip` contains the original voice recogniser, EMG feature extractor, general model file and results script. The Vosk speech model must be installed separately.
+- `Prosthetic_Hand_Deployment.zip` contains the original voice recogniser, EMG feature extractor, general model file and results script. The Vosk speech model must be installed separately.
 - `Prosthetic_Hand_RaspberryPi_Deployment.zip` contains a reconstructed five-servo controller and a separate ADS1115 voltage threshold demo. The demo uses three consecutive readings to confirm a command. It does not run the trained Random Forest.
 
 ## Test without hardware
