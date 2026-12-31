@@ -3,6 +3,15 @@
 
 A Raspberry Pi 4B prototype that explores two ways to control a prosthetic hand. Offline voice commands target individual fingers or the whole hand. The EMG demo uses forearm signal voltage to request a whole-hand movement.
 
+## Project Demonstration
+
+[▶ Watch Smart Prosthetic Hand Demonstration](PASTE_VIDEO_LINK_HERE)
+
+The demonstration includes:
+- Offline voice-controlled finger movements
+- EMG-based hand opening and closing
+- Real-time prototype operation
+
 ## Voice commands
 
 The original Python recogniser uses Vosk with 16 kHz mono audio. It recognises 12 commands, including `open thumb`, `close little finger` and `open hand`. The script prints the requested action. The reconstructed Raspberry Pi controller adds servo control.
